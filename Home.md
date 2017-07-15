@@ -1,5 +1,5 @@
 ## What is *Connote*?
-Web-based knowledge modelling, using <span style="color:blue">terms</span>, relations and links (term tuples). It lets you:
+Web-based knowledge modelling, using terms, relations and links (term tuples). It lets you structure important information via multi-dimensional links and:
 * **explore** 
   * knowledge by clicking on relations (linked terms)
   * typing with autocompletion
