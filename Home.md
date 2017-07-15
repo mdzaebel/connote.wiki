@@ -12,13 +12,11 @@ Web-based knowledge modelling, using <span style="color:blue">terms</span>, rela
   * Name of terms
 * **visualize**
   * Tree tables reduced to really necessary information
-## Why?
-* The world is increasingly complex, cross-linked and faster. We need dynamic nets of our knowledge with arbitrary starting points. 
+## Why / Vision?
+* The world is increasingly complex, cross-linked and faster. We need dynamic knowledge-nets accessible from arbitray starting points.
+## Vision
+* What if you just see what you need?
 ## How?
 * ToDo
 ## Aims?
 * ToDo
-
-t1| t2 | t3
----|---|---
-1| 2| 3
