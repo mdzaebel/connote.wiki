@@ -1,5 +1,4 @@
-## What is *Connote*?
-Web-based knowledge modelling, using terms, relations and links (term tuples). It lets you structure important information via multi-dimensional links and:
+*Connote* is a web-based knowledge modelling system, using terms, relations and links (term tuples). It lets you structure important information via multi-dimensional links and:
 * **explore** 
   * knowledge by clicking on relations (linked terms)
   * typing with autocompletion
