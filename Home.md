@@ -15,7 +15,7 @@ Web-based knowledge modelling, using <span style="color:blue">terms</span>, rela
 ## Why?
 * The world is increasingly complex, cross-linked and faster. We need dynamic knowledge-nets accessible from arbitray starting points.
 ## Vision
-* What if you just see what you need?
+* What if you just see what you need by linking terms?
 ## How?
 * ToDo
 ## Aims?
