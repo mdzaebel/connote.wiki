@@ -10,7 +10,7 @@
   * HTML descriptions for terms
   * Name of terms
 ## Why?
-* The world in cross-linked with multi-links rather than 
+* The world is increasingly complex, cross-linked and faster. We need dynamic nets of our knowledge with arbitrary starting points. 
 ## How?
 * ToDo
 ## Aims?
