@@ -3,10 +3,10 @@
 * **explore** 
   * knowledge by clicking on relations (linked terms)
   * typing with autocompletion
-* **create **
+* **create**
   * data models via links
   * links by simply typing the terms
-* edit 
+* **edit**
   * HTML descriptions for terms
   * Name of terms
 ## Why?
