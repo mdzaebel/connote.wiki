@@ -1,4 +1,4 @@
-## What is *Conntote*?
+## What is *Connote*?
 Web-based knowledge modelling, using <span style="color:blue">terms</span>, relations and links (term tuples). It lets you:
 * **explore** 
   * knowledge by clicking on relations (linked terms)
@@ -12,7 +12,7 @@ Web-based knowledge modelling, using <span style="color:blue">terms</span>, rela
   * Name of terms
 * **visualize**
   * Tree tables reduced to really necessary information
-## Why / Vision?
+## Why?
 * The world is increasingly complex, cross-linked and faster. We need dynamic knowledge-nets accessible from arbitray starting points.
 ## Vision
 * What if you just see what you need?
