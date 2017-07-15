@@ -1,5 +1,5 @@
-## What?
-*Connote* is a web-based knowledge management system, using terms, relations and links (term tuples). It lets you:
+## What is *Conntote*?
+Web-based knowledge modelling, using terms, relations and links (term tuples). It lets you:
 * **explore** 
   * knowledge by clicking on relations (linked terms)
   * typing with autocompletion
