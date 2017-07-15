@@ -1,5 +1,5 @@
 ## What is *Conntote*?
-Web-based knowledge modelling, using terms, relations and links (term tuples). It lets you:
+Web-based knowledge modelling, using <span style="color:blue">terms</span>, relations and links (term tuples). It lets you:
 * **explore** 
   * knowledge by clicking on relations (linked terms)
   * typing with autocompletion
