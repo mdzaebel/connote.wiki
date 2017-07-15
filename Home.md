@@ -13,7 +13,7 @@ Web-based knowledge modelling, using terms, relations and links (term tuples). I
 * **visualize**
   * Tree tables reduced to really necessary information
 ## Why?
-* The world is increasingly complex, cross-linked and faster. We need dynamic knowledge-nets accessible from arbitray starting points.
+* The world is increasingly complex, cross-linked and faster. We need dynamic knowledge-nets accessible from arbitray starting points, that deliver reduced information by stepwise refinement.
 ## Vision
 * What if you just see what you need by linking terms?
 ## How?
